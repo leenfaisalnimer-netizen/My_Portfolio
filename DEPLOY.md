@@ -70,3 +70,22 @@ desktop; a swipe row on tablet and mobile). Each card in `index.html` carries
 Web copies live in `assets/certs/`: `c<N>-900.jpg` for the card and
 `c<N>-2000.jpg` for the full-screen view. To add a certificate, copy one `<li class="stage cert">`
 block, point it at the new images and update its name; the scroll distance adapts automatically.
+
+## Activities
+
+Each activity has a page in `activities/<activity>.html` and photos in
+`assets/activities/<activity>/`: `N.webp` (full size, opens in the viewer),
+`N-900.webp` (gallery) and `cover.webp` (home-page card and page cover).
+
+- **Add details:** replace the `[ACTIVITY DETAILS: …]` placeholder on the page
+  (and `[YEAR]` / `[YOUR ROLE]` where shown).
+- **Add photos:** put the files in the activity's folder and copy one
+  `<figure class="media">` line in the Gallery section.
+
+## References
+
+The References section in `index.html` has three slots. Replace each
+`[REFERENCE … ]` placeholder with the person's review, name and role, and turn
+the `[LINKEDIN URL OR EMAIL]` placeholder into a link (examples are in the
+comment above the section). Add or remove `<li class="ref">` blocks freely; the
+carousel adapts.
