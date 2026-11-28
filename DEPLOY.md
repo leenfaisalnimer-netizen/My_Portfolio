@@ -84,8 +84,7 @@ Each activity has a page in `activities/<activity>.html` and photos in
 
 ## References
 
-The References section in `index.html` has three slots. Replace each
-`[REFERENCE … ]` placeholder with the person's review, name and role, and turn
-the `[LINKEDIN URL OR EMAIL]` placeholder into a link (examples are in the
-comment above the section). Add or remove `<li class="ref">` blocks freely; the
-carousel adapts.
+The References section in `index.html` lists LinkedIn recommendations, quoted
+verbatim, as beige cards (two per view on desktop, one on mobile). To add one,
+copy an `<li class="rcard">` block and change the initials, quote, name, LinkedIn
+URL, role and relationship. The arrows adapt to the number of cards.

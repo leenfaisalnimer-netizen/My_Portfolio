@@ -673,6 +673,16 @@
       });
     }
 
+    /* Reference cards */
+    var rcards = $$('.rcard');
+    if (rcards.length) {
+      gsap.set(rcards, { autoAlpha: 0, y: 40 });
+      ScrollTrigger.batch(rcards, {
+        start: 'top 92%', once: true,
+        onEnter: function (els) { gsap.to(els, { autoAlpha: 1, y: 0, duration: 1.1, stagger: 0.1, clearProps: 'transform' }); }
+      });
+    }
+
     /* Milestones timeline */
     var tlw = $('[data-tl]');
     if (tlw) {
@@ -751,93 +761,55 @@
      11b. Jasmine petals drifting through the hero
      ------------------------------------------------------------------------ */
   function initPetals() {
-    var box = $('[data-petals]');
-    if (!box || env.reduce) return;
+    if (env.reduce) return;
     var flower = '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="#fff">' +
       [0, 72, 144, 216, 288].map(function (r) { return '<ellipse cx="12" cy="6.4" rx="3" ry="5.4" transform="rotate(' + r + ' 12 12)"/>'; }).join('') +
       '</g><circle cx="12" cy="12" r="1.7" fill="#E7C98C"/></svg>';
-    var n = env.desktop() ? 12 : 6;
     var rnd = function (a, b) { return a + Math.random() * (b - a); };
-    for (var i = 0; i < n; i++) {
-      var p = document.createElement('span');
-      p.className = 'petal';
-      p.innerHTML = flower;
-      p.style.cssText = '--x:' + rnd(2, 98).toFixed(1) + '%;--size:' + rnd(12, 24).toFixed(0) + 'px;--dur:' + rnd(16, 28).toFixed(1) + 's;--delay:-' + rnd(0, 28).toFixed(1) + 's;--drift:' + rnd(-90, 90).toFixed(0) + 'px;--rot:' + rnd(180, 560).toFixed(0) + 'deg';
-      box.appendChild(p);
-    }
-    if (hasGSAP) {
-      ScrollTrigger.create({ trigger: '.hero', start: 'top top', end: 'bottom top', onToggle: function (s) { box.classList.toggle('is-paused', !s.isActive); } });
-    }
+    $$('[data-petals]').forEach(function (box) {
+      var inRefs = !!box.closest('.refs');
+      var n = env.desktop() ? (inRefs ? 10 : 12) : (inRefs ? 5 : 6);
+      for (var i = 0; i < n; i++) {
+        var p = document.createElement('span');
+        p.className = 'petal';
+        p.innerHTML = flower;
+        p.style.cssText = '--x:' + rnd(2, 98).toFixed(1) + '%;--size:' + rnd(inRefs ? 9 : 12, inRefs ? 17 : 24).toFixed(0) + 'px;--dur:' + rnd(16, 28).toFixed(1) + 's;--delay:-' + rnd(0, 28).toFixed(1) + 's;--drift:' + rnd(-90, 90).toFixed(0) + 'px;--rot:' + rnd(180, 560).toFixed(0) + 'deg';
+        box.appendChild(p);
+      }
+      if (hasGSAP) {
+        ScrollTrigger.create({ trigger: box.parentElement, start: 'top bottom', end: 'bottom top', onToggle: function (s) { box.classList.toggle('is-paused', !s.isActive); } });
+      }
+    });
   }
 
   /* ------------------------------------------------------------------------
      11c. References carousel (auto-advances, pauses on hover/focus)
      ------------------------------------------------------------------------ */
   function initRefs() {
-    var stage = $('[data-refs]');
-    if (!stage) return;
-    var slides = $$('[data-ref]', stage);
-    var dotsWrap = $('[data-ref-dots]', stage);
-    var DUR = 8000, cur = 0, timer = null, paused = false, visible = false;
-    stage.style.setProperty('--ref-dur', DUR + 'ms');
-    var dots = slides.map(function (s, i) {
-      var li = document.createElement('li');
-      var b = document.createElement('button');
-      b.type = 'button'; b.className = 'refs__dot';
-      b.setAttribute('aria-label', 'Show reference ' + (i + 1));
-      b.innerHTML = '<span></span>';
-      b.addEventListener('click', function () { go(i); });
-      li.appendChild(b); dotsWrap.appendChild(li);
-      return b;
-    });
-    if (slides.length < 2) { $('.refs__controls', stage).hidden = true; return; }
-    var restartBar = function () {
-      var sp = dots[cur].firstChild;
-      sp.style.animation = 'none'; void sp.offsetWidth; sp.style.animation = '';
+    var track = $('[data-refs-track]');
+    if (!track) return;
+    var prev = $('[data-ref-prev]'), next = $('[data-ref-next]');
+    var step = function () {
+      var c = $('.rcard', track);
+      return c ? c.getBoundingClientRect().width + (parseFloat(getComputedStyle(track).columnGap) || 20) : track.clientWidth;
     };
-    var schedule = function () {
-      clearTimeout(timer);
-      if (env.reduce || paused || !visible) return;
-      timer = setTimeout(function () { go(cur + 1); }, DUR);
+    var update = function () {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft >= max;
     };
-    function go(i, quiet) {
-      i = (i + slides.length) % slides.length;
-      slides[cur].classList.remove('is-active'); slides[cur].setAttribute('aria-hidden', 'true');
-      cur = i;
-      slides[cur].classList.add('is-active'); slides[cur].removeAttribute('aria-hidden');
-      dots.forEach(function (d, k) { d.classList.toggle('is-active', k === cur); d.setAttribute('aria-current', k === cur ? 'true' : 'false'); });
-      restartBar();
-      if (!quiet && hasGSAP && !env.reduce) {
-        gsap.fromTo($('[data-ref-quote]', slides[cur]), { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, duration: 1, ease: 'expo.out' });
-        gsap.fromTo($('.ref__person', slides[cur]), { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 1, delay: 0.15, ease: 'expo.out' });
-        gsap.fromTo($('.refs__mark', stage), { scale: 0.82, rotate: -8 }, { scale: 1, rotate: 0, duration: 1.2, ease: 'expo.out' });
-      }
-      schedule();
-    }
-    var pause = function () { paused = true; stage.classList.add('is-paused'); clearTimeout(timer); };
-    var resume = function () { paused = false; stage.classList.remove('is-paused'); restartBar(); schedule(); };
-    stage.addEventListener('mouseenter', pause);
-    stage.addEventListener('mouseleave', resume);
-    stage.addEventListener('focusin', pause);
-    stage.addEventListener('focusout', function (e) { if (!stage.contains(e.relatedTarget)) resume(); });
-    $('[data-ref-prev]', stage).addEventListener('click', function () { go(cur - 1); });
-    $('[data-ref-next]', stage).addEventListener('click', function () { go(cur + 1); });
-    stage.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
-      if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+    var go = function (dir) { track.scrollBy({ left: dir * step(), behavior: env.reduce ? 'auto' : 'smooth' }); };
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
     });
-    var sx = null;
-    stage.addEventListener('pointerdown', function (e) { sx = e.clientX; });
-    stage.addEventListener('pointerup', function (e) {
-      if (sx === null) return;
-      var dx = e.clientX - sx; sx = null;
-      if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1));
-    });
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (visible) { restartBar(); schedule(); } else clearTimeout(timer); }, { threshold: 0.4 }).observe(stage);
-    }
-    go(0, true);
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
   }
+
 
   /* ------------------------------------------------------------------------
      12. Marquee (velocity reactive)
