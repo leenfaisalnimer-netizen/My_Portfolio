@@ -132,10 +132,10 @@
     <div class="nav__inner container">
       <a class="nav__logo" href="#top" aria-label="Leen Nimer, back to top">LN<span class="nav__dot" aria-hidden="true"></span></a>
       <nav class="nav__links" aria-label="Primary">
+        <a href="#skills" data-nav-link>Skills</a>
+        <a href="#certificates" data-nav-link>Certificates</a>
         <a href="#work" data-nav-link>Work</a>
         <a href="#activities" data-nav-link>Activities</a>
-        <a href="#certificates" data-nav-link>Certificates</a>
-        <a href="#story" data-nav-link>Story</a>
         <a href="#recognition" data-nav-link>Recognition</a>
       </nav>
       <a class="btn btn--primary btn--sm nav__cta" href="mailto:leen.faisal.nimer@gmail.com" data-magnetic>
@@ -150,10 +150,11 @@
 
   <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden data-menu>
     <nav class="menu__inner container" aria-label="Mobile">
+      <a href="#skills" class="menu__link"><span>Skills</span></a>
+      <a href="#education" class="menu__link"><span>Education</span></a>
+      <a href="#certificates" class="menu__link"><span>Certificates</span></a>
       <a href="#work" class="menu__link"><span>Work</span></a>
       <a href="#activities" class="menu__link"><span>Activities</span></a>
-      <a href="#certificates" class="menu__link"><span>Certificates</span></a>
-      <a href="#story" class="menu__link"><span>Story</span></a>
       <a href="#recognition" class="menu__link"><span>Recognition</span></a>
       <a href="#references" class="menu__link"><span>References</span></a>
       <a href="#contact" class="menu__link"><span>Contact</span></a>
@@ -300,100 +301,84 @@
       </div>
     </section>
 
-    <!-- 06 · STORY --------------------------------------------------------->
-    <section class="story" id="story" aria-labelledby="story-title">
+    <!-- 04 · SKILLS -------------------------------------------------------->
+    <section class="skills-sec" id="skills" aria-labelledby="skills-title">
       <div class="container">
-        <div class="story__intro">
-          <div class="story__head">
-            <p class="eyebrow" data-reveal>My story</p>
-            <h2 class="h2" id="story-title" data-split>I started building before university.</h2>
+        <header class="skills-sec__head">
+          <div>
+            <p class="eyebrow" data-reveal>Skills</p>
+            <h2 class="h2" id="skills-title" data-split>What I <em>work with.</em></h2>
           </div>
-          <div class="story__body body-l">
-            <p data-reveal>At school I won third place in Jordan's Best Applied Science Projects Competition in 2018, and in 2022 I reached Jordan's top 3 in the StarT International Award. Along the way I worked on Plandr, a plant-disease detection project using image processing, and Smarpl, an IoT greenhouse.</p>
-            <p data-reveal>At Al Hussein Technical University I study Computer Science. In May 2024 I won first place in the Sketch Storm UI/UX competition and third place at the Super Girls ICT Hackathon. In 2025 I spent eight months in the BIG by Orange incubation programme as founder and game project manager of Once Upon a JOurney.</p>
-            <p data-reveal>My degree has taken me through the full lifecycle: requirements, design, software, cloud, data and testing. Alongside it I served as Treasurer of IEEE HTU and now serve as Vice Chair, and I have contributed to GDG on Campus, the Game Development and VR Club and the Abdul Hameed Shoman Foundation.</p>
+          <p class="skills__key"><span>Self-assessed on a four-step scale:</span> Familiar · Working · Proficient · Advanced</p>
+        </header>
+        <!-- Levels: edit data-level (1 Familiar, 2 Working, 3 Proficient, 4 Advanced) and the matching label text. -->
+          <ul class="skills">
+            <li class="skill" data-row><h4 class="skill__area">Languages</h4><ul class="meters"><li class="meter" data-level="4"><span class="meter__name">Python</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="Python: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Java</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Java: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">C</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="C: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">C#</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="C#: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">JavaScript</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="JavaScript: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">PHP</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="PHP: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="4"><span class="meter__name">SQL</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="SQL: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">PL/SQL</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="PL/SQL: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Cypher</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Cypher: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Bash</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Bash: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
+            <li class="skill" data-row><h4 class="skill__area">Software</h4><ul class="meters"><li class="meter" data-level="3"><span class="meter__name">ASP.NET Core MVC</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="ASP.NET Core MVC: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Entity Framework Core</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Entity Framework Core: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">React</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="React: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Node.js</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Node.js: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Express</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Express: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Vue</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Vue: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Bootstrap</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Bootstrap: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Unity</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Unity: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
+            <li class="skill" data-row><h4 class="skill__area">Data</h4><ul class="meters"><li class="meter" data-level="3"><span class="meter__name">Oracle</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Oracle: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">SQL Server</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="SQL Server: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">MySQL</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="MySQL: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">MongoDB</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="MongoDB: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Neo4j</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Neo4j: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">DynamoDB</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="DynamoDB: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Power BI</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Power BI: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">DAX</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="DAX: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">scikit-learn</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="scikit-learn: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">PyGAD</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="PyGAD: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
+            <li class="skill" data-row><h4 class="skill__area">Cloud</h4><ul class="meters"><li class="meter" data-level="3"><span class="meter__name">AWS compute</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="AWS compute: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Networking</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Networking: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Storage</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Storage: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">IAM</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="IAM: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Serverless</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Serverless: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Monitoring</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Monitoring: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
+            <li class="skill" data-row><h4 class="skill__area">Analysis and design</h4><ul class="meters"><li class="meter" data-level="4"><span class="meter__name">Requirements</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="Requirements: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="4"><span class="meter__name">Use cases</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="Use cases: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">User stories</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="User stories: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">UML</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="UML: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">DFDs</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="DFDs: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="4"><span class="meter__name">ERDs</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="ERDs: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Personas</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Personas: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="4"><span class="meter__name">Figma</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="Figma: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
+            <li class="skill" data-row><h4 class="skill__area">Quality and delivery</h4><ul class="meters"><li class="meter" data-level="3"><span class="meter__name">Test plans</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Test plans: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Traceability matrices</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Traceability matrices: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">pytest</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="pytest: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Swagger</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Swagger: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Scrum</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Scrum: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Incremental delivery</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Incremental delivery: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Git and GitHub</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Git and GitHub: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
+            <li class="skill" data-row><h4 class="skill__area">Languages spoken</h4><ul class="meters"><li class="meter" data-level="4"><span class="meter__name">Arabic</span><span class="meter__level">Native</span><span class="meter__bar" role="img" aria-label="Arabic: Native, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">English</span><span class="meter__level">B2 to C1</span><span class="meter__bar" role="img" aria-label="English: B2 to C1, 3 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
+          </ul>
+      </div>
+    </section>
+
+    <!-- 05 · EDUCATION & LEARNING ------------------------------------------->
+    <section class="learn" id="education" aria-labelledby="learn-title">
+      <div class="container">
+        <header class="learn__head">
+          <p class="eyebrow" data-reveal>Education &amp; learning</p>
+          <h2 class="h2" id="learn-title" data-split>Still <em>learning.</em></h2>
+        </header>
+        <div class="learn__grid">
+          <article class="edu-card" data-reveal aria-labelledby="edu-title">
+            <p class="edu-card__kicker">Education</p>
+            <div class="edu-card__main">
+              <div class="edu-card__ring" role="img" aria-label="100 of 135 credit hours completed">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <circle class="edu-card__track" cx="60" cy="60" r="54" />
+                  <circle class="edu-card__fill" cx="60" cy="60" r="54" style="--c:339.29;--o:87.96" data-edu-ring />
+                </svg>
+                <span class="edu-card__ring-label"><strong>100</strong><span>of 135 credit hours</span></span>
+              </div>
+              <div>
+                <h3 class="edu-card__degree" id="edu-title">Bachelor&rsquo;s degree (B.Sc.) in Computer Science</h3>
+                <p class="edu-card__uni">Al Hussein Technical University (HTU)</p>
+              </div>
+            </div>
+            <dl class="edu-card__facts">
+              <div><dt>Academic year</dt><dd>2026/2027</dd></div>
+              <div><dt>Credit hours completed</dt><dd>100</dd></div>
+              <div><dt>Credit hours remaining</dt><dd>35</dd></div>
+              <div><dt>Started</dt><dd>October 2023</dd></div>
+              <div class="edu-card__grad"><dt>Expected graduation</dt><dd>End of Summer Semester 2026/2027</dd></div>
+            </dl>
+          </article>
+
+          <div class="learning" aria-labelledby="learning-title">
+            <h3 class="learning__title" id="learning-title"><span class="learning__pulse" aria-hidden="true"></span>Currently learning <span class="learning__note">In progress, not yet earned</span></h3>
+            <ul class="learning__list">
+              <li class="lcard" data-reveal>
+                <div class="lcard__top"><span class="lcard__provider">SAP</span><span class="lcard__status">In progress</span></div>
+                <h4 class="lcard__name">SAP Certified Associate &ndash; Implementation Consultant &ndash; End-to-End Business Processes for SAP Business Suite</h4>
+                
+                <a class="lcard__link" href="https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-for-the-intelligent-enterprise" target="_blank" rel="noopener">Official certification page <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+              </li>
+              <li class="lcard" data-reveal>
+                <div class="lcard__top"><span class="lcard__provider">Google Career Certificates &middot; Coursera</span><span class="lcard__status">In progress</span></div>
+                <h4 class="lcard__name">Google Data Analytics Professional Certificate</h4>
+                <p class="lcard__focus">Data analytics, in-demand analytical skills and AI training.</p>
+                <a class="lcard__link" href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank" rel="noopener">View the course <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+              </li>
+              <li class="lcard" data-reveal>
+                <div class="lcard__top"><span class="lcard__provider">Google Career Certificates &middot; Coursera</span><span class="lcard__status">In progress</span></div>
+                <h4 class="lcard__name">Google UX Design Professional Certificate</h4>
+                <p class="lcard__focus">UX design, user research, design processes and user-centred design.</p>
+                <a class="lcard__link" href="https://www.coursera.org/professional-certificates/google-ux-design" target="_blank" rel="noopener">View the course <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+              </li>
+            </ul>
           </div>
-        </div>
-
-        <div class="story__proof">
-          <figure class="quote">
-            <blockquote>
-              <p class="quote__text" data-ink>&ldquo;I report what the evidence shows.&rdquo;</p>
-            </blockquote>
-            <figcaption class="quote__body" data-reveal>When three models found no usable signal in 5,000 emergency incidents, that became my finding, and I built my recommendation around it.</figcaption>
-          </figure>
-          <p class="edu" data-reveal><span class="edu__label">Education</span> B.Sc. Computer Science, Al Hussein Technical University (HTU), started October 2023. Expected graduation: <span class="placeholder" title="Placeholder, to be replaced">[GRADUATION DATE]</span>.</p>
-        </div>
-
-        <div class="tl" data-tl>
-          <h3 class="tl__title" data-reveal>Milestones</h3>
-          <ol class="tl__list">
-            <li class="tl__line" aria-hidden="true"><span class="tl__fill" data-tl-fill></span></li>
-            <li class="tl__item" data-tl-item>
-              <span class="tl__dot" aria-hidden="true"></span>
-              <div class="tl__card">
-                <p class="tl__meta"><time>2018</time><span class="tl__tag tl__tag--award">Award</span></p>
-                <h4 class="tl__name">3rd place, Best Applied Science Projects Competition</h4>
-                <p class="tl__org">Hamdi Mango Center for Scientific Research</p>
-              </div>
-            </li>
-            <li class="tl__item" data-tl-item>
-              <span class="tl__dot" aria-hidden="true"></span>
-              <div class="tl__card">
-                <p class="tl__meta"><time>2022</time><span class="tl__tag tl__tag--award">Award</span></p>
-                <h4 class="tl__name">Jordan Top 3, StarT International Award</h4>
-                <p class="tl__org">LUMA Centre Finland</p>
-              </div>
-            </li>
-            <li class="tl__item" data-tl-item>
-              <span class="tl__dot" aria-hidden="true"></span>
-              <div class="tl__card">
-                <p class="tl__meta"><time>Oct 2023</time><span class="tl__tag tl__tag--edu">Education</span></p>
-                <h4 class="tl__name">Started B.Sc. Computer Science</h4>
-                <p class="tl__org">Al Hussein Technical University</p>
-              </div>
-            </li>
-            <li class="tl__item" data-tl-item>
-              <span class="tl__dot" aria-hidden="true"></span>
-              <div class="tl__card">
-                <p class="tl__meta"><time>May 2024</time><span class="tl__tag tl__tag--award">Awards</span></p>
-                <h4 class="tl__name">1st place, Sketch Storm · 3rd place, Super Girls ICT Hackathon</h4>
-                <p class="tl__org">Al Hussein Technical University · Orange Digital Centre Coding School</p>
-              </div>
-            </li>
-            <li class="tl__item" data-tl-item>
-              <span class="tl__dot" aria-hidden="true"></span>
-              <div class="tl__card">
-                <p class="tl__meta"><time>2025</time><span class="tl__tag tl__tag--venture">Entrepreneurship</span></p>
-                <h4 class="tl__name">Once Upon a JOurney, founder and game project manager</h4>
-                <p class="tl__org">BIG by Orange incubation</p>
-              </div>
-            </li>
-            <li class="tl__item" data-tl-item>
-              <span class="tl__dot" aria-hidden="true"></span>
-              <div class="tl__card">
-                <p class="tl__meta"><time>Oct 2025</time><span class="tl__tag tl__tag--lead">Leadership</span></p>
-                <h4 class="tl__name">Treasurer</h4>
-                <p class="tl__org">IEEE HTU</p>
-              </div>
-            </li>
-            <li class="tl__item" data-tl-item>
-              <span class="tl__dot" aria-hidden="true"></span>
-              <div class="tl__card">
-                <p class="tl__meta"><time>Oct 2026</time><span class="tl__tag tl__tag--lead">Leadership</span></p>
-                <h4 class="tl__name">Vice Chair</h4>
-                <p class="tl__org">IEEE HTU</p>
-              </div>
-            </li>
-            <li class="tl__item tl__item--next" data-tl-item>
-              <span class="tl__dot" aria-hidden="true"></span>
-              <div class="tl__card">
-                <p class="tl__meta"><time>Feb 2027</time><span class="tl__tag tl__tag--next">Next</span></p>
-                <h4 class="tl__name">Available full-time</h4>
-                <p class="tl__org">Internship in digital transformation, Amman</p>
-              </div>
-            </li>
-          </ol>
         </div>
       </div>
     </section>
@@ -1066,7 +1051,7 @@
       <div class="container">
         <header class="recognition__head">
           <p class="eyebrow" data-reveal>Recognition</p>
-          <h2 class="h2" id="recognition-title" data-split>Awards, leadership and <em>skills.</em></h2>
+          <h2 class="h2" id="recognition-title" data-split>Awards and <em>leadership.</em></h2>
         </header>
 
         <div class="rec-block" id="awards">
@@ -1157,20 +1142,6 @@
           </ul>
         </div>
 
-        <div class="rec-block" id="skills">
-          <h3 class="rec-block__title">Skills</h3>
-          <p class="skills__key"><span>Self-assessed on a four-step scale:</span> Familiar · Working · Proficient · Advanced</p>
-          <!-- Levels: edit data-level (1 Familiar, 2 Working, 3 Proficient, 4 Advanced) and the matching label text. -->
-          <ul class="skills">
-            <li class="skill" data-row><h4 class="skill__area">Languages</h4><ul class="meters"><li class="meter" data-level="4"><span class="meter__name">Python</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="Python: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Java</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Java: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">C</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="C: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">C#</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="C#: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">JavaScript</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="JavaScript: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">PHP</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="PHP: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="4"><span class="meter__name">SQL</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="SQL: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">PL/SQL</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="PL/SQL: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Cypher</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Cypher: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Bash</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Bash: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
-            <li class="skill" data-row><h4 class="skill__area">Software</h4><ul class="meters"><li class="meter" data-level="3"><span class="meter__name">ASP.NET Core MVC</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="ASP.NET Core MVC: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Entity Framework Core</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Entity Framework Core: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">React</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="React: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Node.js</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Node.js: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Express</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Express: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Vue</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Vue: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Bootstrap</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Bootstrap: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Unity</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Unity: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
-            <li class="skill" data-row><h4 class="skill__area">Data</h4><ul class="meters"><li class="meter" data-level="3"><span class="meter__name">Oracle</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Oracle: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">SQL Server</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="SQL Server: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">MySQL</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="MySQL: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">MongoDB</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="MongoDB: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Neo4j</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Neo4j: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">DynamoDB</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="DynamoDB: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Power BI</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Power BI: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">DAX</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="DAX: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">scikit-learn</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="scikit-learn: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">PyGAD</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="PyGAD: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
-            <li class="skill" data-row><h4 class="skill__area">Cloud</h4><ul class="meters"><li class="meter" data-level="3"><span class="meter__name">AWS compute</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="AWS compute: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Networking</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Networking: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Storage</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Storage: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">IAM</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="IAM: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Serverless</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Serverless: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Monitoring</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Monitoring: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
-            <li class="skill" data-row><h4 class="skill__area">Analysis and design</h4><ul class="meters"><li class="meter" data-level="4"><span class="meter__name">Requirements</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="Requirements: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="4"><span class="meter__name">Use cases</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="Use cases: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">User stories</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="User stories: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">UML</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="UML: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">DFDs</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="DFDs: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="4"><span class="meter__name">ERDs</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="ERDs: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Personas</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Personas: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="4"><span class="meter__name">Figma</span><span class="meter__level">Advanced</span><span class="meter__bar" role="img" aria-label="Figma: Advanced, 4 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
-            <li class="skill" data-row><h4 class="skill__area">Quality and delivery</h4><ul class="meters"><li class="meter" data-level="3"><span class="meter__name">Test plans</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Test plans: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Traceability matrices</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Traceability matrices: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">pytest</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="pytest: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="2"><span class="meter__name">Swagger</span><span class="meter__level">Working</span><span class="meter__bar" role="img" aria-label="Swagger: Working, 2 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Scrum</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Scrum: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Incremental delivery</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Incremental delivery: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">Git and GitHub</span><span class="meter__level">Proficient</span><span class="meter__bar" role="img" aria-label="Git and GitHub: Proficient, 3 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
-            <li class="skill" data-row><h4 class="skill__area">Languages spoken</h4><ul class="meters"><li class="meter" data-level="4"><span class="meter__name">Arabic</span><span class="meter__level">Native</span><span class="meter__bar" role="img" aria-label="Arabic: Native, 4 of 4"><i></i><i></i><i></i><i></i></span></li><li class="meter" data-level="3"><span class="meter__name">English</span><span class="meter__level">B2 to C1</span><span class="meter__bar" role="img" aria-label="English: B2 to C1, 3 of 4"><i></i><i></i><i></i><i></i></span></li></ul></li>
-          </ul>
-        </div>
       </div>
     </section>
 

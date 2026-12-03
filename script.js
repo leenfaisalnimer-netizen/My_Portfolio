@@ -633,7 +633,10 @@
     ScrollTrigger.batch('[data-reveal]', {
       start: 'top 90%',
       once: true,
-      onEnter: function (els) { gsap.to(els, { opacity: 1, y: 0, duration: 1.1, ease: 'expo.out', stagger: 0.08, overwrite: true }); }
+      onEnter: function (els) {
+        gsap.to(els, { opacity: 1, y: 0, duration: 1.1, ease: 'expo.out', stagger: 0.08, overwrite: true });
+        els.forEach(function (el, k) { setTimeout(function () { el.classList.add('is-in'); }, 250 + k * 80); });
+      }
     });
     ScrollTrigger.batch('[data-row]', {
       start: 'top 92%',
