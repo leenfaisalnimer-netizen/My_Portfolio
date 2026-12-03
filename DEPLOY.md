@@ -88,3 +88,12 @@ The References section in `index.html` lists LinkedIn recommendations, quoted
 verbatim, as beige cards (two per view on desktop, one on mobile). To add one,
 copy an `<li class="rcard">` block and change the initials, quote, name, LinkedIn
 URL, role and relationship. The arrows adapt to the number of cards.
+
+## Skill icons
+
+Each skill row shows a small icon from `assets/icons/skills/`. Technology logos
+come from Devicon (MIT licence, `LICENSE-devicon.txt`); the logos remain the
+trademarks of their owners. Skills without a logo (for example Requirements,
+UML, Scrum, Power BI, DAX, PyGAD and the AWS service areas) use simple drawn
+icons in the site's palette. To change an icon, replace the SVG file or point the
+row's `<img>` at another file.
