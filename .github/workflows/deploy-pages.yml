@@ -34,6 +34,14 @@ jobs:
           if [ -f CNAME ]; then cp CNAME _site/; fi
           touch _site/.nojekyll
 
+      - name: Version stylesheet and script links (so browsers never mix old and new files)
+        run: |
+          V="${GITHUB_SHA::8}"
+          find _site -name '*.html' -exec sed -i -E \
+            -e "s#(href=\"(\.\./)?style\.css)\"#\1?v=${V}\"#g" \
+            -e "s#(src=\"(\.\./)?script\.js)\"#\1?v=${V}\"#g" {} +
+          grep -c "style.css?v=${V}" _site/index.html
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
