@@ -40,8 +40,8 @@
   --fs-eyebrow: 0.8125rem;
 
   /* Layout */
-  --max: 1440px;
-  --gutter: clamp(16px, 4vw, 64px);
+  --max: 1160px;
+  --gutter: clamp(20px, 6vw, 112px);
   --gap: clamp(16px, 2vw, 32px);
   --section: clamp(96px, 14vw, 224px);
   --nav-h: 76px;
@@ -912,6 +912,10 @@ html.lenis, html.lenis body { height: auto; }
 .media img { cursor: zoom-in; aspect-ratio: 16 / 10; object-fit: cover; }
 .media figcaption { margin-top: 10px; font-size: .875rem; color: var(--muted); }
 .yt { margin-bottom: clamp(16px, 2vw, 28px); }
+.pvideo { margin-bottom: clamp(8px, 1vw, 16px); }
+.pvideo .yt { max-width: 960px; margin: 0 auto; }
+.pvideo .yt--short { max-width: 380px; }
+.pvideo .yt figcaption { text-align: center; }
 .yt__btn, .yt__frame {
   position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; overflow: hidden;
   border-radius: var(--r-card); background: var(--ink); box-shadow: var(--shadow-card);

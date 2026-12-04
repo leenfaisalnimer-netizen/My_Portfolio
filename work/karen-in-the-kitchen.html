@@ -88,7 +88,7 @@
       <header class="phero container">
         <a class="phero__back" href="../index.html#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left" /></svg> All work</a>
         <div class="phero__meta" data-reveal>
-          <span class="phero__num">Project 11 <span>/ 18</span></span>
+          <span class="phero__num">Project 11 <span>/ 19</span></span>
           <span class="status" data-status="built"><i></i>Built</span>
           
         </div>
@@ -96,12 +96,17 @@
         <p class="phero__summary body-l" data-reveal>A 3D Unity game that teaches CPU scheduling: the chef is the CPU, each order is a process and the kitchen policy is the scheduling algorithm.</p>
       </header>
 
-      <!-- Cover: replace ../assets/work/karen-in-the-kitchen/cover.jpg (1600×1000) with your own image. -->
-      <figure class="pcover container" data-pcover>
-        <div class="pcover__frame">
-          <img src="../assets/work/karen-in-the-kitchen/cover.jpg" alt="The Karen in the Kitchen title screen: the game logo above a Play button in a cartoon diner kitchen." width="1600" height="1000" fetchpriority="high" decoding="async">
-        </div>
-      </figure>
+      <!-- Featured video: click-to-load YouTube player, centred as the page's main element. -->
+      <div class="pvideo container" data-reveal>
+        <figure class="media media--video yt">
+          <button class="yt__btn" type="button" data-yt="skk3L4plUH8" aria-label="Play the Karen in the Kitchen showcase video">
+            <img src="../assets/work/karen-in-the-kitchen/video-poster.webp" alt="" width="1600" height="900" fetchpriority="high" decoding="async">
+            <span class="yt__play" aria-hidden="true"><svg><use href="#play" /></svg></span>
+            <span class="yt__label">Watch the video</span>
+          </button>
+          <figcaption>Gameplay showcase. <a class="link" href="https://youtu.be/skk3L4plUH8" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+        </figure>
+      </div>
 
       <section class="pdetail container" aria-label="Project details">
         <aside class="pfacts" data-reveal>
@@ -126,17 +131,8 @@
           <p class="eyebrow" data-reveal>Gallery</p>
           <h2 class="h2" id="gallery-title" data-split>Inside the <em>project.</em></h2>
         </header>
-        <!-- Video: a YouTube facade; the player loads only when the button is pressed.
-             Images: N-900.webp in the grid, N.webp (data-full) in the full-screen viewer.
+        <!-- Images: N-900.webp in the grid, N.webp (data-full) in the full-screen viewer.
              To add an image, copy a <figure class="media"> line inside .agallery. -->
-        <figure class="media media--video yt" data-reveal>
-          <button class="yt__btn" type="button" data-yt="skk3L4plUH8" aria-label="Play the Karen in the Kitchen showcase video">
-            <img src="../assets/work/karen-in-the-kitchen/video-poster.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
-            <span class="yt__play" aria-hidden="true"><svg><use href="#play" /></svg></span>
-            <span class="yt__label">Watch the showcase</span>
-          </button>
-          <figcaption>Gameplay showcase. <a class="link" href="https://youtu.be/skk3L4plUH8" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
-        </figure>
         <div class="agallery">
           <figure class="media" data-reveal><img src="../assets/work/karen-in-the-kitchen/logo-900.webp" data-full="../assets/work/karen-in-the-kitchen/logo.webp" alt="The Karen in the Kitchen game logo." width="1024" height="1024" loading="lazy" decoding="async"></figure>
           <figure class="media" data-reveal><img src="../assets/work/karen-in-the-kitchen/ingredients-900.webp" data-full="../assets/work/karen-in-the-kitchen/ingredients.webp" alt="The chef character with the game&rsquo;s 3D ingredients: cheese, tomato, bun, patty, carrot, lettuce and sauce." width="1600" height="773" loading="lazy" decoding="async"></figure>
