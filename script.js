@@ -358,7 +358,7 @@
 
       var before = new Map();
       cards.forEach(function (c) { if (!c.classList.contains('is-hidden') && c.offsetParent) { var r = c.getBoundingClientRect(); before.set(c, { x: r.left, y: r.top }); } });
-      cards.forEach(function (c) { c.classList.toggle('is-hidden', !(f === 'all' || c.getAttribute('data-status-row') === f)); });
+      cards.forEach(function (c) { c.classList.toggle('is-hidden', !(f === 'all' || (' ' + c.getAttribute('data-cats') + ' ').indexOf(' ' + f + ' ') >= 0)); });
       groups.forEach(function (g) {
         var n = $$('.pcard-wrap:not(.is-hidden)', g).length;
         g.hidden = n === 0;
