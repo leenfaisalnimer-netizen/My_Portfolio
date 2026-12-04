@@ -510,7 +510,7 @@ html.lenis, html.lenis body { height: auto; }
   animation: petal-fall var(--dur) linear var(--delay) infinite;
 }
 .petal svg { width: 100%; height: 100%; }
-.hero__petals.is-paused .petal, .refs__petals.is-paused .petal { animation-play-state: paused; }
+.hero__petals.is-paused .petal, .refs__petals.is-paused .petal, .skills-sec__petals.is-paused .petal { animation-play-state: paused; }
 @keyframes petal-fall {
   0% { transform: translate3d(0, -40px, 0) rotate(0deg); opacity: 0; }
   8% { opacity: .95; }
@@ -641,7 +641,10 @@ html.lenis, html.lenis body { height: auto; }
 /* --------------------------------------------------------------------------
    12. Skills section + Education & learning
    -------------------------------------------------------------------------- */
-.skills-sec { padding: clamp(72px, 8vw, 120px) 0; background: var(--leaf); color: var(--ivory); }
+.skills-sec { position: relative; overflow: hidden; padding: clamp(72px, 8vw, 120px) 0; background: var(--leaf); color: var(--ivory); }
+.skills-sec__petals { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.skills-sec > .container { position: relative; z-index: 1; }
+.skills-sec__petals .petal { opacity: .7; }
 .skills-sec .h2 { color: var(--ivory); }
 .skills-sec .skills__key { color: var(--ivory-72); }
 .skills-sec .skills__key span { color: var(--ivory); }

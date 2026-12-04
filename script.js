@@ -795,12 +795,15 @@
     var rnd = function (a, b) { return a + Math.random() * (b - a); };
     $$('[data-petals]').forEach(function (box) {
       var inRefs = !!box.closest('.refs');
-      var n = env.desktop() ? (inRefs ? 10 : 12) : (inRefs ? 5 : 6);
+      var sides = box.hasAttribute('data-petals-sides');
+      var small = inRefs || sides;
+      var n = sides ? (env.desktop() ? 14 : 6) : env.desktop() ? (inRefs ? 10 : 12) : (inRefs ? 5 : 6);
       for (var i = 0; i < n; i++) {
         var p = document.createElement('span');
         p.className = 'petal';
         p.innerHTML = flower;
-        p.style.cssText = '--x:' + rnd(2, 98).toFixed(1) + '%;--size:' + rnd(inRefs ? 9 : 12, inRefs ? 17 : 24).toFixed(0) + 'px;--dur:' + rnd(16, 28).toFixed(1) + 's;--delay:-' + rnd(0, 28).toFixed(1) + 's;--drift:' + rnd(-90, 90).toFixed(0) + 'px;--rot:' + rnd(180, 560).toFixed(0) + 'deg';
+        var x = sides ? (i % 2 ? rnd(91, 99) : rnd(1, 9)) : rnd(2, 98);
+        p.style.cssText = '--x:' + x.toFixed(1) + '%;--size:' + rnd(small ? 8 : 12, small ? 15 : 24).toFixed(0) + 'px;--dur:' + rnd(16, 28).toFixed(1) + 's;--delay:-' + rnd(0, 28).toFixed(1) + 's;--drift:' + (sides ? rnd(-30, 30) : rnd(-90, 90)).toFixed(0) + 'px;--rot:' + rnd(180, 560).toFixed(0) + 'deg';
         box.appendChild(p);
       }
       if (hasGSAP) {
