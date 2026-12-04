@@ -911,6 +911,25 @@ html.lenis, html.lenis body { height: auto; }
 .media img, .media video { width: 100%; height: auto; display: block; border-radius: var(--r-card); background: var(--ivory-2); box-shadow: var(--shadow-card); }
 .media img { cursor: zoom-in; aspect-ratio: 16 / 10; object-fit: cover; }
 .media figcaption { margin-top: 10px; font-size: .875rem; color: var(--muted); }
+.yt { margin-bottom: clamp(16px, 2vw, 28px); }
+.yt__btn, .yt__frame {
+  position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; overflow: hidden;
+  border-radius: var(--r-card); background: var(--ink); box-shadow: var(--shadow-card);
+}
+.yt__btn img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; border-radius: 0; box-shadow: none; cursor: pointer; transition: transform 1.2s var(--ease-out), filter .6s; }
+.yt__btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(18, 32, 26, .55), rgba(18, 32, 26, 0) 55%); }
+.yt__btn:hover img { transform: scale(1.03); }
+.yt__play {
+  position: absolute; z-index: 1; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--ivory); color: var(--leaf);
+  box-shadow: 0 0 0 10px rgba(251, 247, 239, .25), 0 24px 48px -16px rgba(0, 0, 0, .5);
+  transition: transform .5s var(--ease-out), box-shadow .5s var(--ease-out);
+}
+.yt__play svg { width: 30px; height: 30px; margin-left: 4px; }
+.yt__btn:hover .yt__play, .yt__btn:focus-visible .yt__play { transform: scale(1.08); box-shadow: 0 0 0 16px rgba(251, 247, 239, .22), 0 24px 48px -16px rgba(0, 0, 0, .5); }
+.yt__label { position: absolute; z-index: 1; left: 22px; bottom: 18px; color: var(--ivory); font-weight: 600; font-size: .9375rem; }
+.yt__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt figcaption { margin-top: 10px; }
 .media__slot {
   aspect-ratio: 16 / 10; border-radius: var(--r-card);
   border: 1px dashed var(--gold); background: repeating-linear-gradient(135deg, rgba(166, 124, 55, .05) 0 12px, rgba(166, 124, 55, 0) 12px 24px);

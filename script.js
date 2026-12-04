@@ -392,7 +392,7 @@
     var lastFocus = null;
     var close = function () { box.hidden = true; img.removeAttribute('src'); if (lenis) lenis.start(); if (lastFocus) lastFocus.focus(); };
     document.addEventListener('click', function (e) {
-      var t = e.target.closest && e.target.closest('.pgallery .media img, [data-full]');
+      var t = e.target.closest && e.target.closest('.pgallery .media > img, [data-full]');
       if (!t) return;
       lastFocus = t;
       var thumb = t.tagName === 'IMG' ? t : t.querySelector('img');
@@ -403,7 +403,29 @@
     });
     box.addEventListener('click', function (e) { if (e.target === box || e.target.hasAttribute('data-lightbox-close')) close(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) close(); });
-    $$('.pgallery .media img').forEach(function (i) { i.setAttribute('tabindex', '0'); i.addEventListener('keydown', function (e) { if (e.key === 'Enter') i.click(); }); });
+    $$('.pgallery .media > img').forEach(function (i) { i.setAttribute('tabindex', '0'); i.addEventListener('keydown', function (e) { if (e.key === 'Enter') i.click(); }); });
+  }
+
+  /* ------------------------------------------------------------------------
+     5b2. YouTube facade: the player (and its cookies/scripts) loads on click
+     ------------------------------------------------------------------------ */
+  function initYouTube() {
+    $$('[data-yt]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var id = btn.getAttribute('data-yt');
+        var wrap = document.createElement('div');
+        wrap.className = 'yt__frame';
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&modestbranding=1';
+        f.title = btn.getAttribute('aria-label').replace(/^Play /, '');
+        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        f.allowFullscreen = true;
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        wrap.appendChild(f);
+        btn.replaceWith(wrap);
+        f.focus();
+      });
+    });
   }
 
   /* ------------------------------------------------------------------------
@@ -470,6 +492,7 @@
     initCopyEmail();
     initFilters();
     initLightbox();
+    initYouTube();
     initRefs();
     initScenes(false);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitWordmark); else fitWordmark();
@@ -1135,6 +1158,7 @@
   initCopyEmail();
   initFilters();
   initLightbox();
+  initYouTube();
   initScenes(true);
   initCurtain();
 
