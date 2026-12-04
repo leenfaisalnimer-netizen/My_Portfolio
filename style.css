@@ -698,6 +698,7 @@ html.lenis, html.lenis body { height: auto; }
 .motion .lcard__status::before { animation: spin 1.6s linear infinite; }
 .lcard__name { margin-top: 10px; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.1rem, 1.4vw, 1.3rem); line-height: 1.25; letter-spacing: -0.015em; color: var(--leaf); text-wrap: balance; }
 .lcard__focus { margin-top: 6px; font-size: .9375rem; color: var(--ink); }
+.lcard__done { margin-top: 6px; font-size: .8125rem; color: var(--gold-deep); }
 .lcard__link { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font-size: .875rem; font-weight: 600; color: var(--leaf); }
 .lcard__link .icon { transition: transform .5s var(--ease-out); }
 .lcard__link:hover .icon { transform: translateX(4px); }
