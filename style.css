@@ -928,6 +928,12 @@ html.lenis, html.lenis body { height: auto; }
 .yt__play svg { width: 30px; height: 30px; margin-left: 4px; }
 .yt__btn:hover .yt__play, .yt__btn:focus-visible .yt__play { transform: scale(1.08); box-shadow: 0 0 0 16px rgba(251, 247, 239, .22), 0 24px 48px -16px rgba(0, 0, 0, .5); }
 .yt__label { position: absolute; z-index: 1; left: 22px; bottom: 18px; color: var(--ivory); font-weight: 600; font-size: .9375rem; }
+.pshowcase { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: start; }
+.yt--short { margin: 0; }
+.pshowcase .media--video { grid-column: auto; }
+.yt--short .yt__btn, .yt--short .yt__frame { aspect-ratio: 9 / 16; }
+.agallery--side { columns: 2 220px; }
+.phero__title-ar { display: block; margin-top: .12em; font-family: var(--font-body); font-weight: 600; font-size: .42em; letter-spacing: 0; color: var(--gold-deep); }
 .yt__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .yt figcaption { margin-top: 10px; }
 .media__slot {
@@ -1314,6 +1320,8 @@ html.lenis, html.lenis body { height: auto; }
   .work__head { align-items: flex-start; }
   .case__row, .pstory .case__row { grid-template-columns: 1fr; gap: 6px; }
   .pgallery__grid { grid-template-columns: 1fr; }
+  .pshowcase { grid-template-columns: 1fr; }
+  .yt--short { max-width: 340px; margin-inline: auto; width: 100%; }
   .pnav { grid-template-columns: 1fr; }
   .pnav__item { grid-template-columns: 110px 1fr; }
   .pcta .btn-row { flex-direction: column; }
