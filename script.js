@@ -739,15 +739,16 @@
       });
     });
 
-    /* Skill meters fill when each tile scrolls into view */
-    $$('.skill .meters').forEach(function (m, i) {
-      var rows = $$('.meter', m);
-      gsap.set(rows, { opacity: 0, y: 8 });
+    /* Skill rings: percentages count up as each category card appears */
+    $$('.skill [data-count-to]').forEach(function (n) { n.textContent = '0'; });
+    $$('.skill').forEach(function (card) {
       ScrollTrigger.create({
-        trigger: m, start: 'top 88%', once: true,
+        trigger: card, start: 'top 92%', once: true,
         onEnter: function () {
-          gsap.to(rows, { opacity: 1, y: 0, duration: 0.6, stagger: 0.04, delay: 0.1 });
-          setTimeout(function () { m.classList.add('is-filled'); }, 250);
+          $$('[data-count-to]', card).forEach(function (n, i) {
+            var o = { v: 0 }, to = +n.getAttribute('data-count-to');
+            gsap.to(o, { v: to, duration: 1.4, delay: 0.2 + i * 0.04, ease: 'power3.out', onUpdate: function () { n.textContent = Math.round(o.v); } });
+          });
         }
       });
     });

@@ -97,3 +97,10 @@ trademarks of their owners. Skills without a logo (for example Requirements,
 UML, Scrum, Power BI, DAX, PyGAD and the AWS service areas) use simple drawn
 icons in the site's palette. To change an icon, replace the SVG file or point the
 row's `<img>` at another file.
+
+## Skill rings
+
+Skills show as progress rings grouped in category cards. Levels map to
+percentages: Familiar 40, Working 60, Proficient 80, Advanced 90 (Arabic is
+Native, 100). To change one, edit the ring's `data-pct`, its `--o` value
+(251.33 x (1 - pct/100)), the number in `data-count-to` and the level text.
