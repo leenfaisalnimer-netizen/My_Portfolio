@@ -95,12 +95,17 @@
         <p class="phero__summary body-l" data-reveal>A quick way for people with allergies, intolerances or insulin resistance to check whether a food suits them, reshaped by feedback.</p>
       </header>
 
-      <!-- Cover: replace ../assets/work/karaz/cover.jpg (1600×1000) with your own image. -->
-      <figure class="pcover container" data-pcover>
-        <div class="pcover__frame">
-          <img src="../assets/work/karaz/cover.jpg" alt="" width="1600" height="1000" fetchpriority="high" decoding="async">
-        </div>
-      </figure>
+      <!-- Featured video: click-to-load YouTube player, centred as the page's main element. -->
+      <div class="pvideo container" data-reveal>
+        <figure class="media media--video yt yt--short">
+          <button class="yt__btn" type="button" data-yt="J9jI9O57LEo" aria-label="Play the Karaz prototype video">
+            <img src="../assets/work/karaz/video-poster.webp" alt="" width="506" height="900" fetchpriority="high" decoding="async">
+            <span class="yt__play" aria-hidden="true"><svg><use href="#play" /></svg></span>
+            <span class="yt__label">Watch the video</span>
+          </button>
+          <figcaption>Prototype walkthrough. <a class="link" href="https://youtube.com/shorts/J9jI9O57LEo" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+        </figure>
+      </div>
 
       <section class="pdetail container" aria-label="Project details">
         <aside class="pfacts" data-reveal>
@@ -108,7 +113,7 @@
             <div class="pfacts__row"><dt>Status</dt><dd><span class="status" data-status="prototype"><i></i>Prototype</span></dd></div>
             <div class="pfacts__row"><dt>Type</dt><dd>University project</dd></div>
             <div class="pfacts__row"><dt>Tools</dt><dd><ul class="pfacts__tools"><li>Figma</li><li>Personas</li><li>Segmentation</li><li>Value Proposition Canvas</li></ul></dd></div>
-            <div class="pfacts__row"><dt>Links</dt><dd class="pfacts__links"><span class="placeholder" title="Placeholder, to be replaced">[FIGMA VIEW LINK]</span></dd></div>
+            <div class="pfacts__row"><dt>Links</dt><dd class="pfacts__links afacts__related"><a class="link" href="https://youtube.com/shorts/J9jI9O57LEo" target="_blank" rel="noopener">Prototype video on YouTube</a><span class="placeholder" title="Placeholder, to be replaced">[FIGMA VIEW LINK]</span></dd></div>
           </dl>
         </aside>
         <dl class="case__rows pstory">
@@ -124,16 +129,9 @@
           <p class="eyebrow" data-reveal>Gallery</p>
           <h2 class="h2" id="gallery-title" data-split>Inside the <em>project.</em></h2>
         </header>
-        <!--
-          ADD MEDIA: put files in assets/work/karaz/ and replace a placeholder <figure> below.
-          Video:  <figure class="media media--video"><video src="../assets/work/karaz/demo.mp4" poster="../assets/work/karaz/demo-poster.jpg" controls playsinline preload="metadata"></video><figcaption>Caption</figcaption></figure>
-          Image:  <figure class="media"><img src="../assets/work/karaz/shot-1.jpg" alt="Describe what the image shows" loading="lazy"><figcaption>Caption</figcaption></figure>
-          Images open full screen when clicked. Add or remove figures freely; the grid adapts.
-        -->
+        <!-- The video is above, directly under the title. Replace a placeholder below with an image:
+             <figure class="media"><img src="../assets/work/karaz/shot-1.jpg" alt="Describe the image" loading="lazy"></figure> -->
         <div class="pgallery__grid">
-          <figure class="media media--video media--slot" data-reveal>
-            <div class="media__slot"><span class="media__icon"><svg aria-hidden="true"><use href="#play" /></svg></span><span class="placeholder" title="Placeholder, to be replaced">[PROJECT VIDEO]</span></div>
-          </figure>
           <figure class="media media--slot" data-reveal>
             <div class="media__slot"><span class="media__icon"><svg aria-hidden="true"><use href="#image" /></svg></span><span class="placeholder" title="Placeholder, to be replaced">[PROJECT IMAGE 1]</span></div>
           </figure>
