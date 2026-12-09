@@ -949,7 +949,7 @@ html.lenis, html.lenis body { height: auto; }
 .pcar__slides { display: grid; border-radius: var(--r-card); overflow: hidden; background: var(--jasmine); box-shadow: var(--shadow-card); border: 1px solid rgba(166, 124, 55, .18); }
 .pcar__slide { grid-area: 1 / 1; margin: 0; opacity: 0; visibility: hidden; transition: opacity .8s var(--ease-out), visibility 0s .8s; }
 .pcar__slide.is-active { opacity: 1; visibility: visible; transition: opacity .8s var(--ease-out); }
-.pcar__slide img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+.pcar__slide img { display: block; width: 100%; height: auto; max-height: max(420px, 74vh); object-fit: contain; background: #fff; cursor: zoom-in; }
 .pcar__slide figcaption { padding: 14px 20px; border-top: 1px solid var(--hairline-soft); font-size: .9375rem; font-weight: 500; color: var(--leaf); background: var(--jasmine); }
 .pcar__btn {
   position: absolute; top: calc(50% - 26px); width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
