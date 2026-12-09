@@ -95,12 +95,44 @@
         <p class="phero__summary body-l" data-reveal>A load-balanced news site across 3 Availability Zones, and a serverless medical appointment system.</p>
       </header>
 
-      <!-- Cover: replace ../assets/work/htunews-healthbooking-aws/cover.jpg (1600×1000) with your own image. -->
-      <figure class="pcover container" data-pcover>
-        <div class="pcover__frame">
-          <img src="../assets/work/htunews-healthbooking-aws/cover.jpg" alt="" width="1600" height="1000" fetchpriority="high" decoding="async">
+      <!-- Screenshot carousel: auto-advances, pauses on hover/focus and when off-screen; click a slide to enlarge. -->
+      <section class="pcarousel container" aria-label="AWS project screenshots" data-carousel>
+        <div class="pcar__stage">
+          <div class="pcar__slides" aria-live="off">
+            <figure class="pcar__slide is-active" aria-roledescription="slide" aria-label="1 of 7">
+              <img src="../assets/work/htunews-healthbooking-aws/architecture-1600.webp" data-full="../assets/work/htunews-healthbooking-aws/architecture.webp" alt="AWS console screenshot. HealthBooking architecture: API Gateway, Lambda, DynamoDB, SNS email and a scheduled daily reset" width="990" height="919" fetchpriority="high" decoding="async">
+              <figcaption>HealthBooking architecture: API Gateway, Lambda, DynamoDB, SNS email and a scheduled daily reset</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="2 of 7" aria-hidden="true">
+              <img src="../assets/work/htunews-healthbooking-aws/htunews-alb-1600.webp" data-full="../assets/work/htunews-healthbooking-aws/htunews-alb.webp" alt="AWS console screenshot. HTUNews: Application Load Balancer, active across three Availability Zones" width="1600" height="750" loading="lazy" decoding="async">
+              <figcaption>HTUNews: Application Load Balancer, active across three Availability Zones</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="3 of 7" aria-hidden="true">
+              <img src="../assets/work/htunews-healthbooking-aws/lambda-functions-1600.webp" data-full="../assets/work/htunews-healthbooking-aws/lambda-functions.webp" alt="AWS console screenshot. HealthBooking: five Lambda functions on Python 3.14" width="1345" height="792" loading="lazy" decoding="async">
+              <figcaption>HealthBooking: five Lambda functions on Python 3.14</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="4 of 7" aria-hidden="true">
+              <img src="../assets/work/htunews-healthbooking-aws/eventbridge-schedule-1600.webp" data-full="../assets/work/htunews-healthbooking-aws/eventbridge-schedule.webp" alt="AWS console screenshot. HealthBooking: EventBridge Scheduler job for the daily reset (cron, UTC)" width="1600" height="1178" loading="lazy" decoding="async">
+              <figcaption>HealthBooking: EventBridge Scheduler job for the daily reset (cron, UTC)</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="5 of 7" aria-hidden="true">
+              <img src="../assets/work/htunews-healthbooking-aws/cloudwatch-dashboard-1600.webp" data-full="../assets/work/htunews-healthbooking-aws/cloudwatch-dashboard.webp" alt="AWS console screenshot. HealthBooking: CloudWatch monitoring dashboard" width="1600" height="826" loading="lazy" decoding="async">
+              <figcaption>HealthBooking: CloudWatch monitoring dashboard</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="6 of 7" aria-hidden="true">
+              <img src="../assets/work/htunews-healthbooking-aws/cloudwatch-dashboard-2-1600.webp" data-full="../assets/work/htunews-healthbooking-aws/cloudwatch-dashboard-2.webp" alt="AWS console screenshot. HealthBooking: CloudWatch dashboard, edit view" width="1600" height="800" loading="lazy" decoding="async">
+              <figcaption>HealthBooking: CloudWatch dashboard, edit view</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="7 of 7" aria-hidden="true">
+              <img src="../assets/work/htunews-healthbooking-aws/cloudwatch-dashboard-3-1600.webp" data-full="../assets/work/htunews-healthbooking-aws/cloudwatch-dashboard-3.webp" alt="AWS console screenshot. HealthBooking: CloudWatch dashboard, earlier layout" width="1600" height="794" loading="lazy" decoding="async">
+              <figcaption>HealthBooking: CloudWatch dashboard, earlier layout</figcaption>
+            </figure>
+          </div>
+          <button class="pcar__btn pcar__btn--prev" type="button" data-car-prev aria-label="Previous screenshot"><svg class="icon" aria-hidden="true"><use href="#arrow-left" /></svg></button>
+          <button class="pcar__btn pcar__btn--next" type="button" data-car-next aria-label="Next screenshot"><svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></button>
         </div>
-      </figure>
+        <ol class="pcar__dots"><li><button class="pcar__dot is-active" type="button" aria-label="Show slide 1: HealthBooking architecture: API Gateway, Lambda, DynamoDB, SNS email and a scheduled daily reset"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 2: HTUNews: Application Load Balancer, active across three Availability Zones"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 3: HealthBooking: five Lambda functions on Python 3.14"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 4: HealthBooking: EventBridge Scheduler job for the daily reset (cron, UTC)"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 5: HealthBooking: CloudWatch monitoring dashboard"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 6: HealthBooking: CloudWatch dashboard, edit view"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 7: HealthBooking: CloudWatch dashboard, earlier layout"><span></span></button></li></ol>
+      </section>
 
       <section class="pdetail container" aria-label="Project details">
         <aside class="pfacts" data-reveal>
@@ -124,15 +156,12 @@
           <p class="eyebrow" data-reveal>Gallery</p>
           <h2 class="h2" id="gallery-title" data-split>Inside the <em>project.</em></h2>
         </header>
-        <!--
-          ADD MEDIA: put files in assets/work/htunews-healthbooking-aws/ and replace a placeholder <figure> below.
-          Video:  <figure class="media media--video"><video src="../assets/work/htunews-healthbooking-aws/demo.mp4" poster="../assets/work/htunews-healthbooking-aws/demo-poster.jpg" controls playsinline preload="metadata"></video><figcaption>Caption</figcaption></figure>
-          Image:  <figure class="media"><img src="../assets/work/htunews-healthbooking-aws/shot-1.jpg" alt="Describe what the image shows" loading="lazy"><figcaption>Caption</figcaption></figure>
-          Images open full screen when clicked. Add or remove figures freely; the grid adapts.
-        -->
+        <!-- The screenshot carousel is above. Replace a placeholder below with an image:
+             <figure class="media"><img src="../assets/work/htunews-healthbooking-aws/shot-1.jpg" alt="Describe the image" loading="lazy"></figure> -->
         <div class="pgallery__grid">
-          <figure class="media media--video media--slot" data-reveal>
-            <div class="media__slot"><span class="media__icon"><svg aria-hidden="true"><use href="#play" /></svg></span><span class="placeholder" title="Placeholder, to be replaced">[PROJECT VIDEO]</span></div>
+          <figure class="media" data-reveal>
+            <img src="../assets/work/htunews-healthbooking-aws/aws-logo.webp" alt="Amazon Web Services logo" width="1600" height="1000" loading="lazy" decoding="async">
+            <figcaption>Amazon Web Services</figcaption>
           </figure>
           <figure class="media media--slot" data-reveal>
             <div class="media__slot"><span class="media__icon"><svg aria-hidden="true"><use href="#image" /></svg></span><span class="placeholder" title="Placeholder, to be replaced">[PROJECT IMAGE 1]</span></div>
