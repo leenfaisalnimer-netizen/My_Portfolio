@@ -957,8 +957,9 @@ html.lenis, html.lenis body { height: auto; }
 }
 .pcar__btn:hover { background: var(--leaf); color: var(--ivory); transform: scale(1.06); }
 .pcar__btn--prev { left: 14px; } .pcar__btn--next { right: 14px; }
-.pcar__dots { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+.pcar__dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; margin-top: 16px; }
 .pcar__dot { position: relative; display: block; width: 44px; height: 24px; }
+@media (max-width: 640px) { .pcar__dots { gap: 4px 6px; } .pcar__dot { width: 20px; } }
 .pcar__dot::before, .pcar__dot span { content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 4px; border-radius: 2px; }
 .pcar__dot::before { background: rgba(35, 72, 58, .15); }
 .pcar__dot span { background: var(--gold); transform-origin: left; transform: scaleX(0); }
