@@ -95,12 +95,36 @@
         <p class="phero__summary body-l" data-reveal>Power BI model with DAX and forecasting on public Amazon product data. Case study only, not commissioned by Nutricost.</p>
       </header>
 
-      <!-- Cover: replace ../assets/work/nutricost-mct-dashboard/cover.jpg (1600×1000) with your own image. -->
-      <figure class="pcover container" data-pcover>
-        <div class="pcover__frame">
-          <img src="../assets/work/nutricost-mct-dashboard/cover.jpg" alt="" width="1600" height="1000" fetchpriority="high" decoding="async">
+      <!-- Dashboard carousel: auto-advances, pauses on hover/focus and when off-screen; click a slide to enlarge. -->
+      <section class="pcarousel container" aria-label="Dashboard screenshots" data-carousel>
+        <div class="pcar__stage">
+          <div class="pcar__slides" aria-live="off">
+            <figure class="pcar__slide is-active" aria-roledescription="slide" aria-label="1 of 5">
+              <img src="../assets/work/nutricost-mct-dashboard/dashboard-c8-1600.webp" data-full="../assets/work/nutricost-mct-dashboard/dashboard-c8.webp" alt="The monitoring dashboard filtered to C8 MCT Oil Powder: best rank, monthly revenue and sales, revenue per unit, minimum discount, average sales rank over time and the sales and revenue-share donuts." width="1600" height="972" fetchpriority="high" decoding="async">
+              <figcaption>Dashboard: C8 MCT Oil Powder</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="2 of 5" aria-hidden="true">
+              <img src="../assets/work/nutricost-mct-dashboard/dashboard-regular-1600.webp" data-full="../assets/work/nutricost-mct-dashboard/dashboard-regular.webp" alt="The monitoring dashboard filtered to Regular MCT Oil Powder, with its sales rank trend and sales and revenue-share donuts." width="1600" height="968" loading="lazy" decoding="async">
+              <figcaption>Dashboard: Regular MCT Oil Powder</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="3 of 5" aria-hidden="true">
+              <img src="../assets/work/nutricost-mct-dashboard/dashboard-both-1600.webp" data-full="../assets/work/nutricost-mct-dashboard/dashboard-both.webp" alt="The monitoring dashboard with both products selected, comparing their average sales rank over time and their share of sales and revenue." width="1600" height="968" loading="lazy" decoding="async">
+              <figcaption>Dashboard: both products compared</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="4 of 5" aria-hidden="true">
+              <img src="../assets/work/nutricost-mct-dashboard/forecast-dax-1600.webp" data-full="../assets/work/nutricost-mct-dashboard/forecast-dax.webp" alt="The DAX forecasting page: a line chart of forecasted values against average sales by month number, with the monthly values in a table." width="1600" height="965" loading="lazy" decoding="async">
+              <figcaption>Forecasting with DAX</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="5 of 5" aria-hidden="true">
+              <img src="../assets/work/nutricost-mct-dashboard/forecast-wizard-1600.webp" data-full="../assets/work/nutricost-mct-dashboard/forecast-wizard.webp" alt="The forecasting page built with Power BI&rsquo;s forecast feature: average sales rank by date with a forecast line and its confidence band." width="1600" height="968" loading="lazy" decoding="async">
+              <figcaption>Forecasting with Power BI&rsquo;s forecast feature</figcaption>
+            </figure>
+          </div>
+          <button class="pcar__btn pcar__btn--prev" type="button" data-car-prev aria-label="Previous screenshot"><svg class="icon" aria-hidden="true"><use href="#arrow-left" /></svg></button>
+          <button class="pcar__btn pcar__btn--next" type="button" data-car-next aria-label="Next screenshot"><svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></button>
         </div>
-      </figure>
+        <ol class="pcar__dots"><li><button class="pcar__dot is-active" type="button" aria-label="Show slide 1: Dashboard: C8 MCT Oil Powder"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 2: Dashboard: Regular MCT Oil Powder"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 3: Dashboard: both products compared"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 4: Forecasting with DAX"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 5: Forecasting with Power BIs forecast feature"><span></span></button></li></ol>
+      </section>
 
       <section class="pdetail container" aria-label="Project details">
         <aside class="pfacts" data-reveal>
@@ -122,16 +146,9 @@
           <p class="eyebrow" data-reveal>Gallery</p>
           <h2 class="h2" id="gallery-title" data-split>Inside the <em>project.</em></h2>
         </header>
-        <!--
-          ADD MEDIA: put files in assets/work/nutricost-mct-dashboard/ and replace a placeholder <figure> below.
-          Video:  <figure class="media media--video"><video src="../assets/work/nutricost-mct-dashboard/demo.mp4" poster="../assets/work/nutricost-mct-dashboard/demo-poster.jpg" controls playsinline preload="metadata"></video><figcaption>Caption</figcaption></figure>
-          Image:  <figure class="media"><img src="../assets/work/nutricost-mct-dashboard/shot-1.jpg" alt="Describe what the image shows" loading="lazy"><figcaption>Caption</figcaption></figure>
-          Images open full screen when clicked. Add or remove figures freely; the grid adapts.
-        -->
+        <!-- The dashboard carousel is above. Replace a placeholder below with an image:
+             <figure class="media"><img src="../assets/work/nutricost-mct-dashboard/shot-1.jpg" alt="Describe the image" loading="lazy"></figure> -->
         <div class="pgallery__grid">
-          <figure class="media media--video media--slot" data-reveal>
-            <div class="media__slot"><span class="media__icon"><svg aria-hidden="true"><use href="#play" /></svg></span><span class="placeholder" title="Placeholder, to be replaced">[PROJECT VIDEO]</span></div>
-          </figure>
           <figure class="media media--slot" data-reveal>
             <div class="media__slot"><span class="media__icon"><svg aria-hidden="true"><use href="#image" /></svg></span><span class="placeholder" title="Placeholder, to be replaced">[PROJECT IMAGE 1]</span></div>
           </figure>

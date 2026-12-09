@@ -429,6 +429,41 @@
   }
 
   /* ------------------------------------------------------------------------
+     5b3. Screenshot carousel (auto-advances; pauses on hover, focus, off-screen)
+     ------------------------------------------------------------------------ */
+  function initCarousel() {
+    $$('[data-carousel]').forEach(function (root) {
+      var slides = $$('.pcar__slide', root), dots = $$('.pcar__dot', root);
+      var DUR = 5500, cur = 0, timer = null, paused = false, visible = false;
+      root.style.setProperty('--car-dur', DUR + 'ms');
+      var schedule = function () { clearTimeout(timer); if (env.reduce || paused || !visible) return; timer = setTimeout(function () { go(cur + 1); }, DUR); };
+      var restartBar = function () { var sp = dots[cur].firstChild; sp.style.animation = 'none'; void sp.offsetWidth; sp.style.animation = ''; };
+      function go(i) {
+        i = (i + slides.length) % slides.length;
+        slides[cur].classList.remove('is-active'); slides[cur].setAttribute('aria-hidden', 'true'); dots[cur].classList.remove('is-active');
+        cur = i;
+        slides[cur].classList.add('is-active'); slides[cur].removeAttribute('aria-hidden'); dots[cur].classList.add('is-active');
+        var img = $('img', slides[cur]); if (img && img.loading === 'lazy') img.loading = 'eager';
+        restartBar(); schedule();
+      }
+      dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+      $('[data-car-prev]', root).addEventListener('click', function () { go(cur - 1); });
+      $('[data-car-next]', root).addEventListener('click', function () { go(cur + 1); });
+      root.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') go(cur - 1); if (e.key === 'ArrowRight') go(cur + 1); });
+      var pause = function () { paused = true; root.classList.add('is-paused'); clearTimeout(timer); };
+      var resume = function () { paused = false; root.classList.remove('is-paused'); restartBar(); schedule(); };
+      root.addEventListener('mouseenter', pause); root.addEventListener('mouseleave', resume);
+      root.addEventListener('focusin', pause); root.addEventListener('focusout', function (e) { if (!root.contains(e.relatedTarget)) resume(); });
+      var sx = null;
+      root.addEventListener('pointerdown', function (e) { sx = e.clientX; });
+      root.addEventListener('pointerup', function (e) { if (sx === null) return; var dx = e.clientX - sx; sx = null; if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1)); });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (visible) { restartBar(); schedule(); } else clearTimeout(timer); }, { threshold: 0.35 }).observe(root);
+      } else { visible = true; schedule(); }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      5c. Page transitions (curtain between the home page and project pages)
      ------------------------------------------------------------------------ */
   function initCurtain() {
@@ -493,6 +528,7 @@
     initFilters();
     initLightbox();
     initYouTube();
+    initCarousel();
     initRefs();
     initScenes(false);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitWordmark); else fitWordmark();
@@ -1163,6 +1199,7 @@
   initFilters();
   initLightbox();
   initYouTube();
+  initCarousel();
   initScenes(true);
   initCurtain();
 

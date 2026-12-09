@@ -944,6 +944,28 @@ html.lenis, html.lenis body { height: auto; }
 .yt--short .yt__btn, .yt--short .yt__frame { aspect-ratio: 9 / 16; }
 .agallery--side { columns: 2 220px; }
 .phero__title-ar { display: block; margin-top: .12em; font-family: var(--font-body); font-weight: 600; font-size: .42em; letter-spacing: 0; color: var(--gold-deep); }
+.pcarousel { margin-bottom: clamp(8px, 1vw, 16px); }
+.pcar__stage { position: relative; max-width: 1100px; margin: 0 auto; }
+.pcar__slides { display: grid; border-radius: var(--r-card); overflow: hidden; background: var(--jasmine); box-shadow: var(--shadow-card); border: 1px solid rgba(166, 124, 55, .18); }
+.pcar__slide { grid-area: 1 / 1; margin: 0; opacity: 0; visibility: hidden; transition: opacity .8s var(--ease-out), visibility 0s .8s; }
+.pcar__slide.is-active { opacity: 1; visibility: visible; transition: opacity .8s var(--ease-out); }
+.pcar__slide img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+.pcar__slide figcaption { padding: 14px 20px; border-top: 1px solid var(--hairline-soft); font-size: .9375rem; font-weight: 500; color: var(--leaf); background: var(--jasmine); }
+.pcar__btn {
+  position: absolute; top: calc(50% - 26px); width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  background: rgba(251, 247, 239, .92); color: var(--leaf); box-shadow: 0 10px 24px -10px rgba(0, 0, 0, .4); transition: background .4s, color .4s, transform .4s var(--ease-out);
+}
+.pcar__btn:hover { background: var(--leaf); color: var(--ivory); transform: scale(1.06); }
+.pcar__btn--prev { left: 14px; } .pcar__btn--next { right: 14px; }
+.pcar__dots { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+.pcar__dot { position: relative; display: block; width: 44px; height: 24px; }
+.pcar__dot::before, .pcar__dot span { content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 4px; border-radius: 2px; }
+.pcar__dot::before { background: rgba(35, 72, 58, .15); }
+.pcar__dot span { background: var(--gold); transform-origin: left; transform: scaleX(0); }
+.pcar__dot.is-active span { animation: car-progress var(--car-dur, 5.5s) linear forwards; }
+.pcarousel.is-paused .pcar__dot.is-active span { animation-play-state: paused; }
+@keyframes car-progress { to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .pcar__dot.is-active span { animation: none; transform: scaleX(1); } }
 .yt__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .yt figcaption { margin-top: 10px; }
 .media__slot {
