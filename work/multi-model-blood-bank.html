@@ -124,22 +124,15 @@
           <p class="eyebrow" data-reveal>Gallery</p>
           <h2 class="h2" id="gallery-title" data-split>Inside the <em>project.</em></h2>
         </header>
-        <!--
-          ADD MEDIA: put files in assets/work/multi-model-blood-bank/ and replace a placeholder <figure> below.
-          Video:  <figure class="media media--video"><video src="../assets/work/multi-model-blood-bank/demo.mp4" poster="../assets/work/multi-model-blood-bank/demo-poster.jpg" controls playsinline preload="metadata"></video><figcaption>Caption</figcaption></figure>
-          Image:  <figure class="media"><img src="../assets/work/multi-model-blood-bank/shot-1.jpg" alt="Describe what the image shows" loading="lazy"><figcaption>Caption</figcaption></figure>
-          Images open full screen when clicked. Add or remove figures freely; the grid adapts.
-        -->
-        <div class="pgallery__grid">
-          <figure class="media media--video media--slot" data-reveal>
-            <div class="media__slot"><span class="media__icon"><svg aria-hidden="true"><use href="#play" /></svg></span><span class="placeholder" title="Placeholder, to be replaced">[PROJECT VIDEO]</span></div>
-          </figure>
-          <figure class="media media--slot" data-reveal>
-            <div class="media__slot"><span class="media__icon"><svg aria-hidden="true"><use href="#image" /></svg></span><span class="placeholder" title="Placeholder, to be replaced">[PROJECT IMAGE 1]</span></div>
-          </figure>
-          <figure class="media media--slot" data-reveal>
-            <div class="media__slot"><span class="media__icon"><svg aria-hidden="true"><use href="#image" /></svg></span><span class="placeholder" title="Placeholder, to be replaced">[PROJECT IMAGE 2]</span></div>
-          </figure>
+        <div class="agallery agallery--code">
+          <figure class="media" data-reveal><img src="../assets/work/multi-model-blood-bank/oracle-queries-1000.webp" data-full="../assets/work/multi-model-blood-bank/oracle-queries.webp" alt="Oracle SQL Developer showing three queries and the delivery results with cold-chain temperatures." width="1000" height="1383" loading="lazy" decoding="async"><figcaption>Oracle SQL: stock count, available units per centre and blood type, and deliveries joined to cold-chain logs</figcaption></figure>
+          <figure class="media" data-reveal><img src="../assets/work/multi-model-blood-bank/neo4j-schema-1000.webp" data-full="../assets/work/multi-model-blood-bank/neo4j-schema.webp" alt="Neo4j schema visualisation with Center, Junction and Hospital nodes connected by ROAD relationships." width="1000" height="503" loading="lazy" decoding="async"><figcaption>Neo4j: the graph schema, with Center, Junction and Hospital nodes linked by ROAD relationships</figcaption></figure>
+          <figure class="media" data-reveal><img src="../assets/work/multi-model-blood-bank/neo4j-reachable-1000.webp" data-full="../assets/work/multi-model-blood-bank/neo4j-reachable.webp" alt="Neo4j query returning places reachable from a centre within three road hops." width="1000" height="521" loading="lazy" decoding="async"><figcaption>Cypher: every place reachable from a centre within 1 to 3 road hops</figcaption></figure>
+          <figure class="media" data-reveal><img src="../assets/work/multi-model-blood-bank/neo4j-shortest-path-1000.webp" data-full="../assets/work/multi-model-blood-bank/neo4j-shortest-path.webp" alt="Neo4j graph of a shortest path from a blood centre through two others to a hospital." width="1000" height="531" loading="lazy" decoding="async"><figcaption>Cypher: the shortest path from a centre to a hospital, counted in road hops</figcaption></figure>
+          <figure class="media" data-reveal><img src="../assets/work/multi-model-blood-bank/mongo-cold-chain-1000.webp" data-full="../assets/work/multi-model-blood-bank/mongo-cold-chain.webp" alt="MongoDB shell showing cold-chain reading documents with differing fields." width="651" height="1159" loading="lazy" decoding="async"><figcaption>MongoDB: cold-chain readings, where each document can carry different fields</figcaption></figure>
+          <figure class="media" data-reveal><img src="../assets/work/multi-model-blood-bank/mongo-hottest-readings-1000.webp" data-full="../assets/work/multi-model-blood-bank/mongo-hottest-readings.webp" alt="MongoDB shell showing cold-chain readings sorted by temperature, highest first." width="1000" height="719" loading="lazy" decoding="async"><figcaption>MongoDB: readings sorted by temperature, highest first</figcaption></figure>
+          <figure class="media" data-reveal><img src="../assets/work/multi-model-blood-bank/mongo-updates-1000.webp" data-full="../assets/work/multi-model-blood-bank/mongo-updates.webp" alt="MongoDB shell running updateOne, updateMany and deleteOne on cold-chain readings." width="1000" height="1165" loading="lazy" decoding="async"><figcaption>MongoDB: update and delete operations on the readings</figcaption></figure>
+          <figure class="media" data-reveal><img src="../assets/work/multi-model-blood-bank/mongo-count-1000.webp" data-full="../assets/work/multi-model-blood-bank/mongo-count.webp" alt="MongoDB shell showing a document count of 47." width="1000" height="435" loading="lazy" decoding="async"><figcaption>MongoDB: document count after the changes</figcaption></figure>
         </div>
       </section>
 

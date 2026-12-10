@@ -1154,6 +1154,7 @@ html.lenis, html.lenis body { height: auto; }
 .agallery .media { break-inside: avoid; margin-bottom: clamp(12px, 1.4vw, 20px); }
 .agallery .media img { aspect-ratio: auto; height: auto; object-fit: initial; }
 .agallery--phones { columns: 4 170px; }
+.agallery--code { columns: 2 320px; }
 .afacts__related { flex-direction: column; align-items: flex-start !important; gap: 6px !important; }
 .afacts__cert { padding: 0; text-align: left; color: var(--leaf); font-size: .9375rem; cursor: zoom-in; }
 
