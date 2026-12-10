@@ -95,12 +95,44 @@
         <p class="phero__summary body-l" data-reveal>ASP.NET Core MVC training platform with EF Core, SQL Server, Identity, three signed-in roles, a Web API and Swagger.</p>
       </header>
 
-      <!-- Cover: replace ../assets/work/trainwise/cover.jpg (1600×1000) with your own image. -->
-      <figure class="pcover container" data-pcover>
-        <div class="pcover__frame">
-          <img src="../assets/work/trainwise/cover.jpg" alt="" width="1600" height="1000" fetchpriority="high" decoding="async">
+      <!-- Screenshot carousel: auto-advances, pauses on hover/focus and when off-screen; click a slide to enlarge. -->
+      <section class="pcarousel container" aria-label="TrainWise screenshots" data-carousel>
+        <div class="pcar__stage">
+          <div class="pcar__slides" aria-live="off">
+            <figure class="pcar__slide is-active" aria-roledescription="slide" aria-label="1 of 7">
+              <img src="../assets/work/trainwise/add-student-1600.webp" data-full="../assets/work/trainwise/add-student.webp" alt="TrainWise screenshot. Instructor: add a student to a course" width="1600" height="518" fetchpriority="high" decoding="async">
+              <figcaption>Instructor: add a student to a course</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="2 of 7" aria-hidden="true">
+              <img src="../assets/work/trainwise/enrolled-students-1600.webp" data-full="../assets/work/trainwise/enrolled-students.webp" alt="TrainWise screenshot. Instructor: enrolled students, mark and grade" width="1600" height="499" loading="lazy" decoding="async">
+              <figcaption>Instructor: enrolled students, mark and grade</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="3 of 7" aria-hidden="true">
+              <img src="../assets/work/trainwise/login-1600.webp" data-full="../assets/work/trainwise/login.webp" alt="TrainWise screenshot. Log in" width="1600" height="870" loading="lazy" decoding="async">
+              <figcaption>Log in</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="4 of 7" aria-hidden="true">
+              <img src="../assets/work/trainwise/my-courses-1600.webp" data-full="../assets/work/trainwise/my-courses.webp" alt="TrainWise screenshot. Student: My Courses" width="1600" height="440" loading="lazy" decoding="async">
+              <figcaption>Student: My Courses</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="5 of 7" aria-hidden="true">
+              <img src="../assets/work/trainwise/live-data-1600.webp" data-full="../assets/work/trainwise/live-data.webp" alt="TrainWise screenshot. Live course data loaded with the Fetch API" width="1600" height="481" loading="lazy" decoding="async">
+              <figcaption>Live course data loaded with the Fetch API</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="6 of 7" aria-hidden="true">
+              <img src="../assets/work/trainwise/instructors-1600.webp" data-full="../assets/work/trainwise/instructors.webp" alt="TrainWise screenshot. Our Instructors" width="1600" height="423" loading="lazy" decoding="async">
+              <figcaption>Our Instructors</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="7 of 7" aria-hidden="true">
+              <img src="../assets/work/trainwise/performance-1600.webp" data-full="../assets/work/trainwise/performance.webp" alt="TrainWise screenshot. Student: performance summary, GPA and standing" width="1600" height="684" loading="lazy" decoding="async">
+              <figcaption>Student: performance summary, GPA and standing</figcaption>
+            </figure>
+          </div>
+          <button class="pcar__btn pcar__btn--prev" type="button" data-car-prev aria-label="Previous screenshot"><svg class="icon" aria-hidden="true"><use href="#arrow-left" /></svg></button>
+          <button class="pcar__btn pcar__btn--next" type="button" data-car-next aria-label="Next screenshot"><svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></button>
         </div>
-      </figure>
+        <ol class="pcar__dots"><li><button class="pcar__dot is-active" type="button" aria-label="Show slide 1: Instructor: add a student to a course"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 2: Instructor: enrolled students, mark and grade"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 3: Log in"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 4: Student: My Courses"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 5: Live course data loaded with the Fetch API"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 6: Our Instructors"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 7: Student: performance summary, GPA and standing"><span></span></button></li></ol>
+      </section>
 
       <section class="pdetail container" aria-label="Project details">
         <aside class="pfacts" data-reveal>
