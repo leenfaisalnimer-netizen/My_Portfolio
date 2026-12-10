@@ -95,12 +95,60 @@
         <p class="phero__summary body-l" data-reveal>Nine C programs using processes, threads, pipes, FIFOs and sockets, tested with 10 concurrent clients. 3.77× speed-up on 4 threads on 700×700 matrices.</p>
       </header>
 
-      <!-- Cover: replace ../assets/work/matrix-manipulation-system/cover.jpg (1600×1000) with your own image. -->
-      <figure class="pcover container" data-pcover>
-        <div class="pcover__frame">
-          <img src="../assets/work/matrix-manipulation-system/cover.jpg" alt="" width="1600" height="1000" fetchpriority="high" decoding="async">
+      <!-- Screenshot carousel: auto-advances, pauses on hover/focus and when off-screen; click a slide to enlarge. -->
+      <section class="pcarousel container" aria-label="Matrix Manipulation System screenshots" data-carousel>
+        <div class="pcar__stage">
+          <div class="pcar__slides" aria-live="off">
+            <figure class="pcar__slide is-active" aria-roledescription="slide" aria-label="1 of 11">
+              <img src="../assets/work/matrix-manipulation-system/ubuntu-c.webp" data-full="../assets/work/matrix-manipulation-system/ubuntu-c.webp" alt="Matrix Manipulation System. Built in C on Ubuntu" width="1344" height="756" fetchpriority="high" decoding="async">
+              <figcaption>Built in C on Ubuntu</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="2 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/noipc-small.webp" data-full="../assets/work/matrix-manipulation-system/noipc-small.webp" alt="Matrix Manipulation System. Multi-process without IPC: 28 × 28 and 28 × 13 matrices printed in full" width="1209" height="1533" loading="lazy" decoding="async">
+              <figcaption>Multi-process without IPC: 28 × 28 and 28 × 13 matrices printed in full</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="3 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/results-transpose.webp" data-full="../assets/work/matrix-manipulation-system/results-transpose.webp" alt="Matrix Manipulation System. Result matrix C and the transposed matrix" width="1225" height="1257" loading="lazy" decoding="async">
+              <figcaption>Result matrix C and the transposed matrix</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="4 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/noipc-500.webp" data-full="../assets/work/matrix-manipulation-system/noipc-500.webp" alt="Matrix Manipulation System. Multi-process without IPC: 500 × 500 matrices, total execution time" width="1531" height="496" loading="lazy" decoding="async">
+              <figcaption>Multi-process without IPC: 500 × 500 matrices, total execution time</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="5 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/multiprocess-ipc.webp" data-full="../assets/work/matrix-manipulation-system/multiprocess-ipc.webp" alt="Matrix Manipulation System. Multi-process with IPC: 500 rows split across 10 worker processes" width="1288" height="1102" loading="lazy" decoding="async">
+              <figcaption>Multi-process with IPC: 500 rows split across 10 worker processes</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="6 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/multithread.webp" data-full="../assets/work/matrix-manipulation-system/multithread.webp" alt="Matrix Manipulation System. Multi-threaded: 500 × 500 matrices" width="1461" height="513" loading="lazy" decoding="async">
+              <figcaption>Multi-threaded: 500 × 500 matrices</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="7 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/multithread-sub.webp" data-full="../assets/work/matrix-manipulation-system/multithread-sub.webp" alt="Matrix Manipulation System. Multi-threaded: 4 worker threads on 302 × 974 and 974 × 414 matrices" width="1486" height="772" loading="lazy" decoding="async">
+              <figcaption>Multi-threaded: 4 worker threads on 302 × 974 and 974 × 414 matrices</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="8 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/socket-client.webp" data-full="../assets/work/matrix-manipulation-system/socket-client.webp" alt="Matrix Manipulation System. Socket client: generates two matrices, sends them and receives the results" width="1318" height="1252" loading="lazy" decoding="async">
+              <figcaption>Socket client: generates two matrices, sends them and receives the results</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="9 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/socket-server.webp" data-full="../assets/work/matrix-manipulation-system/socket-server.webp" alt="Matrix Manipulation System. Socket server: handles five clients and times each operation" width="1195" height="1020" loading="lazy" decoding="async">
+              <figcaption>Socket server: handles five clients and times each operation</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="10 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/socket-launcher-1600.webp" data-full="../assets/work/matrix-manipulation-system/socket-launcher.webp" alt="Matrix Manipulation System. Launcher: starts the server and nine client terminals at once" width="1600" height="998" loading="lazy" decoding="async">
+              <figcaption>Launcher: starts the server and nine client terminals at once</figcaption>
+            </figure>
+            <figure class="pcar__slide" aria-roledescription="slide" aria-label="11 of 11" aria-hidden="true">
+              <img src="../assets/work/matrix-manipulation-system/log-service.webp" data-full="../assets/work/matrix-manipulation-system/log-service.webp" alt="Matrix Manipulation System. Log service: TCP search of the server log and UDP log download" width="1293" height="1317" loading="lazy" decoding="async">
+              <figcaption>Log service: TCP search of the server log and UDP log download</figcaption>
+            </figure>
+          </div>
+          <button class="pcar__btn pcar__btn--prev" type="button" data-car-prev aria-label="Previous screenshot"><svg class="icon" aria-hidden="true"><use href="#arrow-left" /></svg></button>
+          <button class="pcar__btn pcar__btn--next" type="button" data-car-next aria-label="Next screenshot"><svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></button>
         </div>
-      </figure>
+        <ol class="pcar__dots"><li><button class="pcar__dot is-active" type="button" aria-label="Show slide 1: Built in C on Ubuntu"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 2: Multi-process without IPC: 28 × 28 and 28 × 13 matrices printed in full"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 3: Result matrix C and the transposed matrix"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 4: Multi-process without IPC: 500 × 500 matrices, total execution time"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 5: Multi-process with IPC: 500 rows split across 10 worker processes"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 6: Multi-threaded: 500 × 500 matrices"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 7: Multi-threaded: 4 worker threads on 302 × 974 and 974 × 414 matrices"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 8: Socket client: generates two matrices, sends them and receives the results"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 9: Socket server: handles five clients and times each operation"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 10: Launcher: starts the server and nine client terminals at once"><span></span></button></li><li><button class="pcar__dot" type="button" aria-label="Show slide 11: Log service: TCP search of the server log and UDP log download"><span></span></button></li></ol>
+      </section>
 
       <section class="pdetail container" aria-label="Project details">
         <aside class="pfacts" data-reveal>
